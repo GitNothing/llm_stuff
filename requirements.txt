@@ -1,0 +1,15 @@
+# --- Web server ---
+flask==3.0.3
+werkzeug==3.0.3
+
+# --- LangChain ecosystem (aligned to latest stable releases) ---
+langchain==0.3.27
+langchain-ollama==0.3.6
+# Let pip resolve langchain-community; or pin loosely if needed:
+langchain-community>=0.2.19,<0.3.0
+
+# Vector store
+faiss-cpu==1.8.0.post1
+
+# PDF parsing
+pypdf==4.3.1
