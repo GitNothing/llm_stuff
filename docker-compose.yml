@@ -52,9 +52,9 @@ services:
                - ./:/app
           environment:
                - PYTHONUNBUFFERED=1
-          depends_on:
-               open-webui:
-                    condition: service_healthy
+          # depends_on:
+          #      open-webui:
+          #           condition: service_healthy
           command: >
                sh -c "pip install --no-cache-dir -r requirements.txt &&
                     exec python index.py"
